@@ -1,0 +1,1 @@
+Boot into safe mode and head to `C:\Users\USERNAME\Appdata\Roaming\Microsoft\Start Menu\Programs\Startup`, then delete `Test.bat`
